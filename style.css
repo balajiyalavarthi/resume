@@ -1,0 +1,36 @@
+.header{
+    text-align: center;
+    background-color: black;
+    color : white
+}
+
+hr{
+    height: 5px;
+    background-color: gray;
+}
+
+#bg-h1{
+    background-color: lightgray;
+    color: black;
+    text-align: left;
+}
+
+h5{
+   color: grey;
+}
+
+.project{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.education{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+}
+
+#date{
+    color: black;
+}
